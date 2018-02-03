@@ -15,4 +15,5 @@ Current user design specs:
 |Action|Description|
 |---|---|
 |Held on boot|Resets to factory default|
-|Pressed while running|Enter config mode without resetting data|
+|Held 5 sec while running|Enter config mode without resetting|
+|Pressed in config mode|Exit config mode|
